@@ -12,7 +12,7 @@ This pipeline tests for differential cell type proportions (DCTP) across disease
 
 ## Pipeline Workflow
 
-![screenshot](images/cell_type_proportion_workflow.png)
+![screenshot](images/cell_type_proportion.png)
 
 
 ---
