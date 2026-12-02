@@ -37,7 +37,7 @@ Within the script, set the following variables before running:
 |---|---|---|
 | `sample` | Column name for donor IDs in `obs` | `"SampleID"` |
 | `condition` | Column name for disease/condition in `obs` | `"general_disease"` |
-| `cluster` | Column name for cell type annotations in `obs` | `"annotation_04142026"` |
+| `cluster` | Column name for cell type annotations in `obs` | `"annotation_06012026"` |
 | `study` | Column name for batch/cohort blocking variable in `obs` | `"study"` |
 | `design` | R formula for design matrix | `~ 0 + condition` |
 | `transform` | Proportion transformation | `"asin"` or `"logit"` |
